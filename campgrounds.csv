@@ -4100,7 +4100,7 @@ facility_id,name,state,agency,rec_area,lat,lon,reservable,booking,total_sites,el
 255205,Alsea Falls Recreation Site (Campground),OR,BLM,Mary's Peak Extensive,44.320561,-123.487822,True,reservable,38,False,False,False,True,True,32,False,https://www.recreation.gov/camping/campgrounds/255205,
 255240,Pink House Recreation Site,ID,BLM,Cottonwood Field Office (BLM),46.502222,-116.348055,True,partly,20,True,True,False,True,True,,False,https://www.recreation.gov/camping/campgrounds/255240,
 255253,Garden Creek Campground,ID,BLM,,43.976666,-114.066666,False,first-come,0,False,False,False,False,False,,False,,
-255278,Horsethief Campground,UT,BLM,,38.584290,-109.814209,True,partly,0,False,False,False,False,False,,False,https://www.recreation.gov/camping/campgrounds/255278,
+255278,Horsethief Campground,UT,BLM,,38.584290,-109.814209,True,partly,0,False,False,False,False,False,,False,,
 255279,Cowboy Camp,UT,BLM,,38.560590,-109.793749,False,first-come,7,False,False,False,False,False,,False,,
 255286,Toto Creek Campground,GA,USACE,Lake Sidney Lanier,34.394944,-83.986778,True,reservable,9,False,False,False,True,True,35,False,https://www.recreation.gov/camping/campgrounds/255286,
 255303,Medicine Lake Recreation Area,CA,FS,Modoc National Forest,41.585844,-121.585569,True,partly,75,False,False,False,True,True,75,False,https://www.recreation.gov/camping/campgrounds/255303,
