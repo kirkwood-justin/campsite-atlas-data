@@ -4118,7 +4118,7 @@ facility_id,name,state,agency,rec_area,lat,lon,reservable,booking,total_sites,el
 256932,Big Meadow Campground,CA,FS,Sequoia National Forest,36.718474,-118.829874,True,reservable,43,False,False,False,True,True,42,False,https://www.recreation.gov/camping/campgrounds/256932,
 256933,White Spar Campground,AZ,FS,Prescott National Forest,34.506169,-112.477681,True,reservable,56,False,False,False,True,True,91,False,https://www.recreation.gov/camping/campgrounds/256933,
 256945,Equestrian Campground,UT,BLM,,39.080133,-110.661828,False,first-come,11,False,False,False,False,False,,False,,
-256959,Sids Mountain Wilderness - The Wedge,UT,BLM,,39.093158,-110.758775,False,first-come,0,False,False,False,False,False,,False,,
+256959,Sids Mountain Wilderness - The Wedge,UT,BLM,,39.093158,-110.758775,False,first-come,0,False,False,False,False,False,,True,,
 257007,Superbowl Group Site,UT,BLM,Bears Ears National Monument,38.145151,-109.621006,True,reservable,1,False,False,False,True,True,,False,https://www.recreation.gov/camping/campgrounds/257007,
 257029,Temple Mountain Campground East,UT,BLM,,38.656772,-110.661225,False,first-come,0,False,False,False,False,False,,True,,
 257030,Temple Moutain Campground West,UT,BLM,,38.667778,-110.685542,False,first-come,0,False,False,False,False,False,,True,,
