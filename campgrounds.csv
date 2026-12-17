@@ -2004,7 +2004,7 @@ facility_id,name,state,agency,rec_area,lat,lon,reservable,booking,total_sites,el
 232462,Rocky Mountain National Park Glacier Basin Campground,CO,NPS,Rocky Mountain National Park,40.329167,-105.593333,True,reservable,158,False,False,False,True,True,35,False,https://www.recreation.gov/camping/campgrounds/232462,
 232463,Rocky Mountain National Park Moraine Park Campground,CO,NPS,Rocky Mountain National Park,40.362500,-105.601944,True,reservable,258,True,False,False,True,True,40,False,https://www.recreation.gov/camping/campgrounds/232463,
 232464,Kalaloch,WA,NPS,Olympic National Park,47.613056,-124.374722,True,reservable,168,False,False,False,True,True,52,False,https://www.recreation.gov/camping/campgrounds/232464,
-232465,Ohanapecosh Campground,WA,NPS,Mount Rainier National Park,46.731111,-121.570278,True,reservable,192,False,False,False,True,True,32,False,https://www.recreation.gov/camping/campgrounds/232465,https://www.nps.gov/mora/planyourvisit/campgrounds.htm
+232465,Ohanapecosh Campground,WA,NPS,Mount Rainier National Park,46.731111,-121.570278,True,reservable,178,False,False,False,True,True,32,False,https://www.recreation.gov/camping/campgrounds/232465,https://www.nps.gov/mora/planyourvisit/campgrounds.htm
 232466,Cougar Rock Campground,WA,NPS,Mount Rainier National Park,46.767222,-121.794444,True,reservable,184,False,False,False,False,False,35,False,https://www.recreation.gov/camping/campgrounds/232466,https://www.nps.gov/mora/planyourvisit/campgrounds.htm
 232467,Mammoth Cave Campground,KY,NPS,Mammoth Cave National Park,37.190278,-86.091389,True,reservable,111,True,False,True,True,True,40,False,https://www.recreation.gov/camping/campgrounds/232467,
 232468,Maple Springs,KY,NPS,Mammoth Cave National Park,37.207222,-86.131667,True,partly,7,True,True,False,True,True,50,False,https://www.recreation.gov/camping/campgrounds/232468,
@@ -3215,7 +3215,7 @@ facility_id,name,state,agency,rec_area,lat,lon,reservable,booking,total_sites,el
 234148,Deer Flat Group Site (Horseshoe Bend Campground),OR,FS,Umpqua National Forest,43.288477,-122.627400,True,partly,1,False,False,False,True,False,35,False,https://www.recreation.gov/camping/campgrounds/234148,
 234150,Sunny Gulch Campground,ID,FS,Sawtooth National Forest,44.176111,-114.909167,True,partly,46,False,False,False,True,True,35,False,https://www.recreation.gov/camping/campgrounds/234150,
 234151,Friendship Campground,UT,FS,Uinta-Wasatch-Cache National Forest,41.660833,-111.665278,True,reservable,8,False,False,False,True,True,,False,https://www.recreation.gov/camping/campgrounds/234151,
-234153,Mike Harris,ID,FS,Caribou-Targhee National Forest,43.556389,-111.068889,True,reservable,12,False,False,False,True,True,40,False,https://www.recreation.gov/camping/campgrounds/234153,
+234153,Mike Harris,ID,FS,Caribou-Targhee National Forest,43.556389,-111.068889,True,reservable,27,False,False,False,True,True,40,False,https://www.recreation.gov/camping/campgrounds/234153,
 234156,Butte Lake,CA,NPS,Lassen Volcanic National Park,40.565000,-121.305278,True,reservable,81,False,False,False,True,True,45,False,https://www.recreation.gov/camping/campgrounds/234156,https://www.nps.gov/lavo/planyourvisit/butte-lake-campground.htm
 234162,Butte Lake Group,CA,NPS,Lassen Volcanic National Park,40.565000,-121.305278,True,reservable,6,False,False,False,True,True,45,False,https://www.recreation.gov/camping/campgrounds/234162,
 234164,Picnic Point,ID,FS,Boise National Forest,44.650833,-115.672500,True,partly,8,False,False,False,True,True,,False,https://www.recreation.gov/camping/campgrounds/234164,
@@ -3855,7 +3855,7 @@ facility_id,name,state,agency,rec_area,lat,lon,reservable,booking,total_sites,el
 250001,Court Sheriff Campground,MT,BOR,Canyon Ferry Lake,46.657936,-111.707717,True,reservable,48,False,False,False,True,True,100,False,https://www.recreation.gov/camping/campgrounds/250001,
 250002,Riverside Campground,MT,BOR,Canyon Ferry Lake,46.656358,-111.734819,True,reservable,28,False,False,False,True,True,40,False,https://www.recreation.gov/camping/campgrounds/250002,
 250004,Crystal Lake Group Campsite,MT,FS,Helena-Lewis and Clark National Forest,46.796533,-109.510858,True,reservable,1,False,False,False,True,True,,False,https://www.recreation.gov/camping/campgrounds/250004,
-250009,Gallo Campground,NM,NPS,Chaco Culture National Historical Park,36.027778,-107.958333,True,reservable,29,False,False,False,True,True,41,False,https://www.recreation.gov/camping/campgrounds/250009,
+250009,Gallo Campground,NM,NPS,Chaco Culture National Historical Park,36.027778,-107.958333,True,reservable,29,False,False,False,True,True,104,False,https://www.recreation.gov/camping/campgrounds/250009,
 250010,Blanchard Springs Recreation Area,AR,FS,Ozark-St. Francis National Forests,35.974381,-92.177200,True,partly,24,True,True,False,True,True,25,False,https://www.recreation.gov/camping/campgrounds/250010,
 250013,White Cliffs Park,AR,USACE,Millwood Lake,33.765000,-94.058611,True,reservable,25,True,True,False,True,True,60,False,https://www.recreation.gov/camping/campgrounds/250013,
 250021,Porcupine Campground,WY,FS,Bighorn National Forest,44.830833,-107.858333,True,reservable,16,False,False,False,True,False,100,False,https://www.recreation.gov/camping/campgrounds/250021,
