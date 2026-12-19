@@ -1593,7 +1593,7 @@ facility_id,name,state,agency,rec_area,lat,lon,reservable,booking,total_sites,el
 232017,Baby Doe,CO,FS,Pike and San Isabel National Forests & Cimarron and Comanche National Grasslands,39.269722,-106.350556,True,reservable,51,False,False,False,True,False,45,False,https://www.recreation.gov/camping/campgrounds/232017,
 232018,Beckler River Campground,WA,FS,Mt. Baker-Snoqualmie National Forest,47.732406,-121.333063,True,reservable,27,False,False,False,True,True,40,False,https://www.recreation.gov/camping/campgrounds/232018,
 232019,Big Bend,WV,FS,Monongahela National Forest,38.895694,-79.245694,True,partly,46,False,False,False,True,False,30,False,https://www.recreation.gov/camping/campgrounds/232019,
-232020,Black Mountain (San Bernardino),CA,FS,John Wayne National Forest,33.834167,-116.738889,True,reservable,1,False,False,False,True,False,12,False,https://www.recreation.gov/camping/campgrounds/232020,
+232020,Black Mountain,CA,FS,John Wayne National Forest,33.834167,-116.738889,True,reservable,1,False,False,False,True,False,12,False,https://www.recreation.gov/camping/campgrounds/232020,
 232021,Black Oak,CA,FS,Eldorado National Forest,38.904167,-120.587500,True,reservable,4,False,False,False,True,True,40,False,https://www.recreation.gov/camping/campgrounds/232021,
 232022,Boulder Basin,CA,FS,John Wayne National Forest,33.826389,-116.753889,True,reservable,37,False,False,False,True,False,20,False,https://www.recreation.gov/camping/campgrounds/232022,
 232023,Boulder Creek Campground,WA,FS,Mt. Baker-Snoqualmie National Forest,48.715415,-121.694457,True,reservable,14,False,False,False,True,True,30,False,https://www.recreation.gov/camping/campgrounds/232023,
